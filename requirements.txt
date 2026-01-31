@@ -1,0 +1,16 @@
+# FastAPI 及相关依赖
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.18
+
+# 数据库相关
+sqlalchemy==2.0.36
+aiomysql==0.2.0
+pymysql==1.1.1
+
+# 数据验证
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# 环境变量管理
+python-dotenv==1.0.1
